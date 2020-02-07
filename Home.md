@@ -30,18 +30,16 @@
 ## パラメーター例
 `` ["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
     "0■■588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"]
-``
 ## 戻り値
 アクセスキー文字列
 ### 例
+```curl
 Request
-
-``curl -X POST --data '{"jsonrpc":"2.0","method":"do_getAccessKey","params":'{["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f","588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"],"id":64}'
-``
+curl -X POST --data '{"jsonrpc":"2.0","method":"do_getAccessKey","params":'{["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f","588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"],"id":64}'
 Result
-``{
+{
   "id":64,
   "jsonrpc": "2.0",
   "result": "0x47173285a8d7341e5e972fc677286384f802f8ef42a5ec5f03bbfa254cb01fad"
 }
-``
+```
