@@ -338,7 +338,6 @@ Result
 ## do_btoCoin
    企業から個人へeth仮想通貨(単位wei)送信処理
 ## パラメーター
-addr1 common.Address,addr2 common.Address, privateKey string, wei int64
 1. addr1
 2. addr2
 3. privateKey
