@@ -210,6 +210,36 @@ Result
 }
 
 ```
+## do_writeBook
+   ブックマーク保存
+## パラメーター
+1. Bookmarkデータ
+2. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_writeBook","params":[
+       {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+        "addr2":"0xdae60407e43906dE200924863623969E71B7800C",
+        "bn":"",
+        "date":"2020/02/07 22:01",
+        "memo":"メモ"
+},
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. 正常 0
+2. 異常 -1
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": 0
+}
+```
+
 
 
 
