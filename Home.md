@@ -1,8 +1,3 @@
-# カールの例の説明
-以下のcurlオプションは、ノードがコンテンツタイプについて不平を言う応答を返す場合があります。これは、--dataオプションがコンテンツタイプをapplication / x-www-form-urlencodedに設定するためです。ノードで問題が発生した場合は、呼び出しの開始時に-H "Content-Type：application / json"を配置して、ヘッダーを手動で設定します。
-
-また、例にはcurl ex 127.0.0.1:8545に与えられた最後の引数でなければならないURL / IPとポートの組み合わせも含まれていません。
-
 # JSON-RPCメソッド
 * ノードアクセスキーを取得：[do_getAccessKey](#do_getAccessKey)
 * ユーザ登録： [do_userRegister](#do_userRegister)
