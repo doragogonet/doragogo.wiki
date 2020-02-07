@@ -47,6 +47,7 @@ Result
 }
 ```
 ## do_userRegister
+   ユーザ登録処理
 ##　パラメーター
 1,Userデータ
 
