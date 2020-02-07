@@ -48,19 +48,20 @@ Result
 
 ## パラメーター例
 ```json
- [{"loginid":ログインメール,
-    "passwd":パスワード,
-    "addr":アドレス,
-    "privkey":秘密鍵,
-    "flg":0個人、1企業,
-    "fname":姓,
-    "lname":名,
-    "cname":会社名,
-    "duns":D-U-N-SR Number,
-    "openflg":0 履歴書公開 1履歴非公開,
-    "auth":二段階認証有効1・無効0,
-    "key":アクセスキー
-    }]
+{"jsonrpc":"2.0","method":"do_userRegister","params":[{
+     "loginid":"doragogo@ebskk.com",
+    "passwd":"passwdpasswd",
+    "addr":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb■■",
+    "privkey":"04588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC6■■",
+    "flg":"1",
+    "fname":"DORA",
+    "lname":"GOGO",
+    "cname":"EBSKK INC.",
+    "duns":"D-U-N-SR Number",
+    "openflg":"0",
+    "auth":"1",
+    "key":"0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797■■"
+    }],"id":67}
 ```
 ## 戻り値
 1:ユーザが存在している。
