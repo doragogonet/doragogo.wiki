@@ -301,6 +301,38 @@ Result
     "result": 0
 }```
 
+## do_readPay
+   申請、支払取得
+## パラメーター
+1. addr1
+2. addr2
+3. accesskey
 
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_readPay","params":[
+        "0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+        "0xdae60407e43906dE200924863623969E71B7800C",
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. Payment
+2. nil=異常
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": {
+        "addr1": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f",
+        "addr2": "0xdae60407e43906de200924863623969e71b7800c",
+        "stat1": "1",
+        "stat2": "0",
+        "date": "2020/02/07"
+    }
+}
+
+```
 
 
