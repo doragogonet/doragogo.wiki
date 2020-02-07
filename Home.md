@@ -146,3 +146,35 @@ Result
     }
 }
 ```
+## do_userauthWrite
+   本人認証データ保存
+## パラメーター
+1. User_authデータ
+2. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_userauthWrite","params":[
+       { "addr":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+        "img1":"証明書写真1",
+        "img2":"証明書写真2",
+        "img3":"証明書写真3",
+        "img4":"証明書写真4",
+        "appr":"0",
+        "rank":"2",
+        "commet":"コメント"},
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+userデータ
+=nil 異常
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": 0
+}
+```
+
+
