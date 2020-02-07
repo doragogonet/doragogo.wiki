@@ -46,3 +46,12 @@ Result
   "result": "0x47173285a8d7341e5e972fc677286384f802f8ef42a5ec5f03bbfa254cb01fad"
 }
 ```
+## do_userRegister
+##　パラメーター
+1,ユーザアドレス
+2,ユーザ秘密鍵
+## パラメーター例
+```json
+ ["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+    "0■■588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"]
+```
