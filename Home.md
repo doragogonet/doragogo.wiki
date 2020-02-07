@@ -22,5 +22,5 @@
 * メッセージをＤＢから取得する： [do_RecvRirekiMessage](#do_RecvRirekiMessage)
 
 # JSON RPC APIリファレンス
-
+> do_getAccessKey
 Welcome to the doragogo wiki!
