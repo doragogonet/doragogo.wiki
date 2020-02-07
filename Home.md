@@ -272,6 +272,34 @@ Result
 }
 ```
 
+## do_writePay
+   申請、支払保存
+## パラメーター
+1. Payment
+2. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_writePay","params":[
+        {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",  #企業担当アドレス
+         "addr2": "0xdae60407e43906dE200924863623969E71B7800C", #個人アドレス
+         "stat1":"1",                                           #申請 済=1
+         "stat2":"0",                                           #支払い 済=1
+         "date":"2020/02/07"                                    #支払い日付
+        },
+      "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. 正常 0
+2. 異常 -1
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": 0
+}```
 
 
 
