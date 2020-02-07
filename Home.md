@@ -84,13 +84,14 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"do_userRegister","params":[{
     "duns":"D-U-N-SR Number",
     "openflg":"0",
     "auth":"1",
-    "key":""
+    "key":"0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
     }],"id":67}'
 
 Result
 {
-  "id":64,
-  "jsonrpc": "2.0",
-  "result": "0x47173285a8d7341e5e972fc677286384f802f8ef42a5ec5f03bbfa254cb01fad"
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": 0
 }
+
 ```
