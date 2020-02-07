@@ -52,7 +52,17 @@ Result
 
 ## パラメーター例
 ```json
- `[{"loginid":ログインメール,"passwd":パスワード,
+ `[{"loginid":ログインメール,
+    "passwd":パスワード,
     "addr":アドレス,
-         Timestamp string               `json:"time"`  //t := time.Now() t.String
+    "privkey":秘密鍵,
+    "flg":0個人、1企業
+    "fname":姓
+    "lname":名
+    "cname":会社名
+    "duns":D-U-N-SR Number
+    "openflg":0 履歴書公開 1履歴非公開
+    "auth":二段階認証有効1・無効0
+    "key":アクセスキー
+    }]
 ```
