@@ -335,5 +335,35 @@ Result
 }
 
 ```
+## do_btoCoin
+   企業から個人へeth仮想通貨(単位wei)送信処理
+## パラメーター
+addr1 common.Address,addr2 common.Address, privateKey string, wei int64
+1. addr1
+2. addr2
+3. privateKey
+4. wei数量
+5. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_btoCoin","params":[
+        "0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+        "0xdae60407e43906dE200924863623969E71B7800C",
+        "04588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617",
+		100000,
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1008bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. Transactハッシュ文字列
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": "0x2ed5efe3a9da93b229250097884579847bd3b300c9ce84f93f42ef951551fccc"
+}
+```
 
 
