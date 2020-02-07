@@ -364,5 +364,47 @@ Result
     "result": "0x2ed5efe3a9da93b229250097884579847bd3b300c9ce84f93f42ef951551fccc"
 }
 ```
+## do_sendDoraToken
+   幣送信(1DOR=1000mDor)送信処理
+## パラメーター
+fromAddress common.Address,privateKey string,toAddress common.Address,amount int64,accessKey string
+1. fromAddress
+2. privateKey
+3. toAddress
+4. amount数量(単位mdor)
+5. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_sendDoraToken","params":[
+        "0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+        "04588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617",
+        "0xdae60407e43906dE200924863623969E71B7800C",
+		10000,
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1008bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. Transact
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": {
+        "nonce": "0x28",
+        "gasPrice": "0x3b9aca00",
+        "gas": "0x1e8480",
+        "to": "0x07fc7639ce696642d7fa4dea1548a02df0067544",
+        "value": "0x0",
+        "input": "0xa9059cbb000000000000000000000000dae60407e43906de200924863623969e71b7800c0000000000000000000000000000000000000000000000000000000000002710",
+        "v": "0x1c",
+        "r": "0xf00848c738460297e5587f5d06f09562585f03e924b9ba537e6821ef2975f6c7",
+        "s": "0x728be68baf61def8a28212e193a38ce4c7cfeca9c63bc4222e475a56c1303bd0",
+        "hash": "0x4f3e601eb08e74a505f759d891f8426131eb58cdd74621d1c12352fac9aa016e"
+    }
+}
+```
+
 
 
