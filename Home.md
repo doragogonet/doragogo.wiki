@@ -96,3 +96,53 @@ Result
 }
 
 ```
+## do_login
+   ログイン
+## パラメーター
+1. uid
+2. passwd
+3. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_login","params":[
+     "doragogo@ebskk.com",
+    "passwdpasswd",
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797■■"
+    ],"id":67}
+```
+## 戻り値
+userデータ
+=nil 異常
+
+### 例
+
+```curl
+Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"do_login","params":[
+     "doragogo@ebskk.com",
+    "passwdpasswd",
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797□□"
+    ],"id":67}'
+
+Result
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": {
+        "loginid": "doragogo@ebskk.com",
+        "passwd": "passwdpasswd",
+        "addr": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f",
+        "privkey": "04588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC6□□",
+        "flg": "1",
+        "fname": "DORA",
+        "lname": "GOGO",
+        "cname": "EBSKK INC.",
+        "duns": "D-U-N-SR Number",
+        "openflg": "0",
+        "price": 20000000000000000,
+        "auth": "0",
+        "key": "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797□□"
+    }
+}
+```
