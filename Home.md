@@ -48,10 +48,11 @@ Result
 ```
 ## do_userRegister
 ##　パラメーター
-1,ユーザアドレス
-2,ユーザ秘密鍵
+1,Userデータ
+
 ## パラメーター例
 ```json
- ["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
-    "0■■588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"]
+ `[{"loginid":ログインメール,"passwd":パスワード,
+    "addr":アドレス,
+         Timestamp string               `json:"time"`  //t := time.Now() t.String
 ```
