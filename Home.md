@@ -299,7 +299,8 @@ Result
     "jsonrpc": "2.0",
     "id": 67,
     "result": 0
-}```
+}
+```
 
 ## do_readPay
    申請、支払取得
