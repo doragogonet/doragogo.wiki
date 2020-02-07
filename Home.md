@@ -34,9 +34,11 @@
 ## 戻り値
 アクセスキー文字列
 ### 例
-``Request<br>
+``Request
+
 curl -X POST --data '{"jsonrpc":"2.0","method":"do_getAccessKey","params":'{["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f","588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"],"id":64}'
-Result<br>
+Result
+
 {
   "id":64,
   "jsonrpc": "2.0",
