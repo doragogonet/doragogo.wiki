@@ -52,13 +52,45 @@ Result
     "passwd":パスワード,
     "addr":アドレス,
     "privkey":秘密鍵,
-    "flg":0個人、1企業
-    "fname":姓
-    "lname":名
-    "cname":会社名
-    "duns":D-U-N-SR Number
-    "openflg":0 履歴書公開 1履歴非公開
-    "auth":二段階認証有効1・無効0
+    "flg":0個人、1企業,
+    "fname":姓,
+    "lname":名,
+    "cname":会社名,
+    "duns":D-U-N-SR Number,
+    "openflg":0 履歴書公開 1履歴非公開,
+    "auth":二段階認証有効1・無効0,
     "key":アクセスキー
     }]
+```
+## 戻り値
+1:ユーザが存在している。
+-1:アクセスキーか保存が異常
+0:正常
+
+
+### 例
+
+```curl
+Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"do_userRegister","params":[{
+     "loginid":"doragogo@ebskk.com",
+    "passwd":"passwdpasswd",
+    "addr":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+    "privkey":"04588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617",
+    "flg":"1",
+    "fname":"DORA",
+    "lname":"GOGO",
+    "cname":"EBSKK INC.",
+    "duns":"D-U-N-SR Number",
+    "openflg":"0",
+    "auth":"1",
+    "key":""
+    }],"id":67}'
+
+Result
+{
+  "id":64,
+  "jsonrpc": "2.0",
+  "result": "0x47173285a8d7341e5e972fc677286384f802f8ef42a5ec5f03bbfa254cb01fad"
+}
 ```
