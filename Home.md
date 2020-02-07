@@ -20,8 +20,8 @@
 ## do_getAccessKey
 ノードアクセスキーを取得する
 ## パラメーター
-* 1,ユーザアドレス
-* 2,ユーザ秘密鍵
+1. ユーザアドレス
+2. ユーザ秘密鍵
 ## パラメーター例
 ```json
  ["0x■■7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
@@ -43,12 +43,12 @@ Result
 ```
 ## do_userRegister
    ユーザ登録処理
-##　パラメーター
-1,Userデータ
+## パラメーター
+1. Userデータ
 
 ## パラメーター例
 ```json
- `[{"loginid":ログインメール,
+ [{"loginid":ログインメール,
     "passwd":パスワード,
     "addr":アドレス,
     "privkey":秘密鍵,
