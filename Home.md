@@ -405,5 +405,38 @@ Result
 }
 ```
 
+## do_sendRirekiMessage
+   分散メッセージ送信
+## パラメーター
+1. RPC_MsgRireki
+2. port
+3. accesskey# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_sendRirekiMessage","params":[
+       { "kubun":"A",
+         "from":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
+         "to":"0xdae60407e43906dE200924863623969E71B7800C",
+         "data":"よろしくお願い申し上げます。",
+         "time":"2020/02/08 11:03"
+       },
+       "8546",
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. メッセージハッシュ
+2. error
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": "0x95b42a87486414c646af29a70ccba8b29fa702ce0ade17d4f01322083f7fb1b4"
+}
+
+```
+
+
+
 
 
