@@ -367,7 +367,6 @@ Result
 ## do_sendDoraToken
    幣送信(1DOR=1000mDor)送信処理
 ## パラメーター
-fromAddress common.Address,privateKey string,toAddress common.Address,amount int64,accessKey string
 1. fromAddress
 2. privateKey
 3. toAddress
