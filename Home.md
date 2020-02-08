@@ -410,7 +410,9 @@ Result
 ## パラメーター
 1. RPC_MsgRireki
 2. port
-3. accesskey# パラメーター例
+3. accesskey
+
+# パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_sendRirekiMessage","params":[
        { "kubun":"A",
@@ -481,6 +483,49 @@ Result
 }
 
 ```
+## do_sendRireki
+   履歴書データをブロックチェーンに送信する
+## パラメーター
+1. RPC_Rireki 
+2. accesskey
+
+# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_sendRireki","params":[
+        {"addr":"0xdae60407e43906dE200924863623969E71B7800C",
+        "_date":"2020/02/08 18:29",
+        "exp":"活かせる経験・知識・技術",
+        "qua":"資格など",
+        "pr": "自己PR"},
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+
+```
+
+## 戻り値
+1. Transaction
+2. error
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": {
+        "nonce": "0xeb",
+        "gasPrice": "0x3b9aca00",
+        "gas": "0x1e8480",
+        "to": "0x0000000000000000000000000000000000000000",
+        "value": "0x0",
+        "input": "0xf8568332323294dae60407e43906de200924863623969e71b7800c808080f094000000000000000000000000000000000000000080c0c0d48080808080808080808080808080808080808080808080808080808080808080",
+        "v": "0x1b",
+        "r": "0xf4824ca8ac4abea5c31bd27fc7936bbdbda2b164a9eff03fd1389241e8c1090d",
+        "s": "0x11e0dd0b1d66a627ffce54fad4b077ec58e18164e007438fc3b8a91a2fbd00d1",
+        "hash": "0xa47e4a8ba11d6f13a268daa54ad8ac9117983934763be6d7aa40555586e3613f"
+    }
+}
+
+```
+
 
 
 
