@@ -530,6 +530,13 @@ Result
 }
 
 ```
+## do_getRirekiDB
+   履歴書データを受信する
+## パラメーター
+1. address
+2. number   0は最新履歴データ
+3. accesskey
+
 
 # パラメーター例
 ```json
@@ -740,8 +747,9 @@ Result
         }
     ]
 }
-
 ```
+
+
 
 
 
