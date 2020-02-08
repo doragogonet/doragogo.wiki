@@ -492,12 +492,17 @@ Result
 # パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_sendRireki","params":[
-        {"addr":"0xdae60407e43906dE200924863623969E71B7800C",
-        "_date":"2020/02/08 18:29",
-        "exp":"活かせる経験・知識・技術",
-        "qua":"資格など",
-        "pr": "自己PR"},
-        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+      {
+        "keyword":"管理システム、PM(2)",
+        "addr":"0xdae60407e43906dE200924863623969E71B7800C",
+        "job":"情報処理",
+        "age":"35",
+        "sex":"男",
+        "pr":"自己PR",
+        "ct":"日本",
+        "ann":"500"
+       },
+       "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
     ],"id":67}
 
 ```
