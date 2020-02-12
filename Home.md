@@ -809,8 +809,20 @@ Result
 }
 ```
 
-
-
-
-
+## do_getETHBalance  
+ ETH残高取得
+## パラメーター
+1. addr
+# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_getETHBalance","params":["0x5D2Fe87b7AFd3B833cF8cf796582aBb9e7Ac3d9c"],"id":67}
+```
+## do_getDORBalance
+DOR残高取得
+## パラメーター
+1. addr
+# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_getDORBalance","params":["0x5D2Fe87b7AFd3B833cF8cf796582aBb9e7Ac3d9c"],"id":67}
+```
 
