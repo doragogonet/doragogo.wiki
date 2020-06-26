@@ -9,7 +9,9 @@
 * 申請＆支払い保存： [do_writePay](#do_writePay)
 * 申請＆支払い取得： [do_readPay](#do_readPay)
 * 履歴書データ送信： [do_sendRireki](#do_sendRireki)
-* 履歴書ＤＢデータ取得： [do_getRirekiDB](#do_getRirekiDB)
+* 最新履歴書取得： [do_getRireki](#do_getRireki)
+* 全部履歴書取得： [do_getAllRireki](#do_getAllRireki)
+
 * 企業→個人仮想通貨ETH送信： [do_btoCoin](#do_btoCoin)
 * トークン送信： [do_SendDoraToken](#do_SendDoraToken) 
 * メッセージ送信： [do_SendRirekiMessage](#do_SendRirekiMessage)
@@ -489,24 +491,74 @@ Result
 ## do_sendRireki
    履歴書データをブロックチェーンに送信する
 ## パラメーター
-1. RPC_Rireki 
+1. WebResume
 2. accesskey
 
 # パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_sendRireki","params":[
       {
-        "keyword":"管理システム、PM(2)",
-        "addr":"0xdae60407e43906dE200924863623969E71B7800C",
-        "job":"情報処理",
-        "age":"35",
-        "sex":"男",
-        "pr":"自己PR",
-        "ct":"日本",
-        "ann":"500"
-       },
-       "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
-    ],"id":67}
+        "addr": 			//アドレス,		
+        "resume1": [		//職務履歴
+            {
+                "jobflg": 	//在職中・離職,
+                "count": 	//転職回数,
+                "co": 		//勤務先会社名,
+                "emp": 		//社員数,
+                "type": 	//雇用形態,
+                "position":	//現在の役職,
+                "from": 	//勤務期間from,
+                "to": 		//勤務期間to,
+                "indu1": 	//業種大分類,
+                "indu2": 	//業種小分類,
+                "job1": 	//職種大分類,
+                "job2": 	//職種中分類,
+                "job3": 	//職種小分類,
+                "duties": 	//職務内容,,
+                "income": 	//年収,
+                "bonus": 	//年間賞与,
+                "monsa": 	//月給,
+                "oversa": 	//内残業手当
+            },
+         ],
+        "resume2": {//希望条件
+            "job":			//希望職種,
+            "country": 		//希望勤務国,
+            "place": 		//希望勤務地,
+            "type": 		//希望雇用形態,
+            "income":		//希望年収
+        },
+        "resume3": [//学歴
+            {
+                "career":	//最終学歴,
+                "type": 	//学校種別,
+                "major": 	//専攻,
+                "name": 	//学校名,
+                "faculty": 	//学部名,
+                "depar": 	//学科名,
+                "admi": 	//入学年月,
+                "gradu": 	//卒業年月,
+                "status": 	//卒業区分
+            }
+        ],
+        "resume4": [//語学
+            {
+                "lang": 	//語学,
+                "conver": 	//会話力,
+                "read": 	//読解力,
+                "writ": 	//作文力,
+                "exper": 	//ビジネス利用経験
+            }
+         ],
+		"resume5": [ //経験・スキル
+            {
+                "occup": 	//経験職種,
+                "years":	//年数
+            }
+        ],
+        "update": 			//更新日付時刻
+    }
+}
 
 ```
 
@@ -533,26 +585,24 @@ Result
 }
 
 ```
-## do_getRirekiDB
+## do_getRireki
    履歴書データを受信する
 ## パラメーター
 1. address
-2. number   0は最新履歴データ
-3. accesskey
+2. accesskey
 
 
 # パラメーター例
 ```json
-{"jsonrpc":"2.0","method":"do_getRirekiDB","params":[
+{"jsonrpc":"2.0","method":"do_getRireki","params":[
         "0xdae60407e43906dE200924863623969E71B7800C",
-         0,
         "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
       ],"id":67}
 
 ```
 
 ## 戻り値
-1. RPC_Rireki配列
+1. WebResume
 2. error
 
 ```json
@@ -561,192 +611,39 @@ Result
     "id": 67,
     "result": [
         {
-            "bn": "222",
-            "addr": "0xdae60407e43906de200924863623969e71b7800c",
-            "hash": "",
-            "keyword": "",
-            "job": "",
-            "_data": {
-                "addr": "0x0000000000000000000000000000000000000000",
-                "_date": "",
-                "offces": [],
-                "projects": [],
-                "tech": {
-                    "_os": "",
-                    "_name1": "",
-                    "_yy1": "",
-                    "_lev1": "",
-                    "_lang": "",
-                    "_name2": "",
-                    "_yy2": "",
-                    "_lev2": "",
-                    "_fwk": "",
-                    "_name3": "",
-                    "_yy3": "",
-                    "_lev3": "",
-                    "_db": "",
-                    "_name4": "",
-                    "_yy4": "",
-                    "_lev4": "",
-                    "_etc": "",
-                    "_name5": "",
-                    "_yy5": "",
-                    "_lev5": ""
-                },
-                "exp": "",
-                "qua": "",
-                "pr": ""
-            },
-            "age": "",
-            "sex": "",
-            "ct": "",
-            "cr": "",
-            "wc": "",
-            "wl": "",
-            "cj": "",
-            "ann": "",
-            "ind": ""
-        },
+            WebResume
+        }
+    ]
+}
+```
+
+## do_getAllRireki
+   履歴書データを受信する
+## パラメーター
+1. address
+2. accesskey
+
+
+# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_getAllRireki","params":[
+        "0xdae60407e43906dE200924863623969E71B7800C",
+        "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+      ],"id":67}
+
+```
+
+## 戻り値
+1. WebResume配列
+2. error
+
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": [
         {
-            "bn": "223",
-            "addr": "0xdae60407e43906de200924863623969e71b7800c",
-            "hash": "",
-            "keyword": "管理システム、PM",
-            "job": "情報処理",
-            "_data": {
-                "addr": "0x0000000000000000000000000000000000000000",
-                "_date": "",
-                "offces": [],
-                "projects": [],
-                "tech": {
-                    "_os": "",
-                    "_name1": "",
-                    "_yy1": "",
-                    "_lev1": "",
-                    "_lang": "",
-                    "_name2": "",
-                    "_yy2": "",
-                    "_lev2": "",
-                    "_fwk": "",
-                    "_name3": "",
-                    "_yy3": "",
-                    "_lev3": "",
-                    "_db": "",
-                    "_name4": "",
-                    "_yy4": "",
-                    "_lev4": "",
-                    "_etc": "",
-                    "_name5": "",
-                    "_yy5": "",
-                    "_lev5": ""
-                },
-                "exp": "",
-                "qua": "",
-                "pr": ""
-            },
-            "age": "35",
-            "sex": "男",
-            "ct": "日本",
-            "cr": "",
-            "wc": "",
-            "wl": "",
-            "cj": "",
-            "ann": "500",
-            "ind": ""
-        },
-        {
-            "bn": "224",
-            "addr": "0xdae60407e43906de200924863623969e71b7800c",
-            "hash": "",
-            "keyword": "管理システム、PM(1)",
-            "job": "情報処理",
-            "_data": {
-                "addr": "0x0000000000000000000000000000000000000000",
-                "_date": "",
-                "offces": [],
-                "projects": [],
-                "tech": {
-                    "_os": "",
-                    "_name1": "",
-                    "_yy1": "",
-                    "_lev1": "",
-                    "_lang": "",
-                    "_name2": "",
-                    "_yy2": "",
-                    "_lev2": "",
-                    "_fwk": "",
-                    "_name3": "",
-                    "_yy3": "",
-                    "_lev3": "",
-                    "_db": "",
-                    "_name4": "",
-                    "_yy4": "",
-                    "_lev4": "",
-                    "_etc": "",
-                    "_name5": "",
-                    "_yy5": "",
-                    "_lev5": ""
-                },
-                "exp": "",
-                "qua": "",
-                "pr": ""
-            },
-            "age": "35",
-            "sex": "男",
-            "ct": "日本",
-            "cr": "",
-            "wc": "",
-            "wl": "",
-            "cj": "",
-            "ann": "500",
-            "ind": ""
-        },
-        {
-            "bn": "225",
-            "addr": "0xdae60407e43906de200924863623969e71b7800c",
-            "hash": "",
-            "keyword": "管理システム、PM(2)",
-            "job": "情報処理",
-            "_data": {
-                "addr": "0x0000000000000000000000000000000000000000",
-                "_date": "",
-                "offces": [],
-                "projects": [],
-                "tech": {
-                    "_os": "",
-                    "_name1": "",
-                    "_yy1": "",
-                    "_lev1": "",
-                    "_lang": "",
-                    "_name2": "",
-                    "_yy2": "",
-                    "_lev2": "",
-                    "_fwk": "",
-                    "_name3": "",
-                    "_yy3": "",
-                    "_lev3": "",
-                    "_db": "",
-                    "_name4": "",
-                    "_yy4": "",
-                    "_lev4": "",
-                    "_etc": "",
-                    "_name5": "",
-                    "_yy5": "",
-                    "_lev5": ""
-                },
-                "exp": "",
-                "qua": "",
-                "pr": ""
-            },
-            "age": "35",
-            "sex": "男",
-            "ct": "日本",
-            "cr": "",
-            "wc": "",
-            "wl": "",
-            "cj": "",
-            "ann": "500",
-            "ind": ""
+            [WebResume]
         }
     ]
 }
