@@ -47,13 +47,13 @@ Result
         "id": [
             {
                 "url": "wechat",
-                "appid": "wx171c50e9c0e8a023",
-                "key": "f922f993044edcacc5ebe7f76a7ea1d1"
+                "appid": "wx171c50e9c0e8aNNNN",
+                "key": "f922f993044edcacc5ebe7f76a7eXXXX"
             },
             {
                 "url": "line",
                 "appid": "222222",
-                "key": "12345678qqqqq9"
+                "key": "12345678qqqXXXXX"
             }
         ],
 　　　　　//電話認証
@@ -61,22 +61,22 @@ Result
             {
                 "code": "081",
                 "tel": "12057495686",
-                "account": "AC94178b62e580da8ba046302441bc8db8",
-                "key": "dcd3595df7015d41f606968691c65e8b"
+                "account": "AC94178b62e580da8ba046302441bcXXXXX",
+                "key": "dcd3595df7015d41f606968691c6AAAAAA"
             },
             {
                 "code": "086",
                 "tel": "8888",
                 "account": "",
-                "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNrvDl"
+                "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNrXXXXDl"
             }
         ],
 　　　　　//地図
         "map": {
             "code": "baidu",
-            "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNrvDl"
+            "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNAAAl"
         },
-        "access": "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0",
+        "access": "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea179AAA",
         "addr": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f"
     }
 }
