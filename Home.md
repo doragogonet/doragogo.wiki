@@ -31,7 +31,8 @@
     "0■■588A38E3ACC27F75E167661696D059FD3FC9E805A3D5D739994AF3121DC617"]
 ```
 ## 戻り値
-アクセスキー文字列
+サーバ固定値
+
 ### 例
 ```curl
 Request
@@ -39,9 +40,45 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"do_getAccessKey","params":'{["0x
 
 Result
 {
-  "id":64,
-  "jsonrpc": "2.0",
-  "result": "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": {
+         //OpenID関係
+        "id": [
+            {
+                "url": "wechat",
+                "appid": "wx171c50e9c0e8a023",
+                "key": "f922f993044edcacc5ebe7f76a7ea1d1"
+            },
+            {
+                "url": "line",
+                "appid": "222222",
+                "key": "12345678qqqqq9"
+            }
+        ],
+　　　　　//電話認証
+        "tel": [
+            {
+                "code": "081",
+                "tel": "12057495686",
+                "account": "AC94178b62e580da8ba046302441bc8db8",
+                "key": "dcd3595df7015d41f606968691c65e8b"
+            },
+            {
+                "code": "086",
+                "tel": "8888",
+                "account": "",
+                "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNrvDl"
+            }
+        ],
+　　　　　//地図
+        "map": {
+            "code": "baidu",
+            "key": "mTuE6LPuWI10YF1Krvv4WQYHQePNrvDl"
+        },
+        "access": "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0",
+        "addr": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f"
+    }
 }
 ```
 ## do_userRegister
