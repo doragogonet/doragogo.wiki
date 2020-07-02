@@ -18,6 +18,8 @@
 * メッセージをＤＢから取得する： [do_RecvRirekiMessage](#do_RecvRirekiMessage)
 * 履歴書原簿保存： [do_writeLedger](#do_writeLedger)
 * 履歴書原簿取得： [do_getLedger](#do_getLedger)
+* データ件数取得： [do_heartbeat](#do_heartbeat)
+
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
@@ -760,3 +762,20 @@ DOR残高取得
 {"jsonrpc":"2.0","method":"do_getDORBalance","params":["0x5D2Fe87b7AFd3B833cF8cf796582aBb9e7Ac3d9c"],"id":67}
 ```
 
+## do_heartbeat  
+ メッセージ件数取得
+## パラメーター
+1. addr (nil時に全件）
+# パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_heartbeat","params":["0x1b1232a71ea9679e1e36a6e9d35b73e5fe135000"],"id":67}
+```
+
+戻り値
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 67,
+    "result": 2
+}
+```
