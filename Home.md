@@ -759,13 +759,14 @@ DOR残高取得
 1. addr
 # パラメーター例
 ```json
-{"jsonrpc":"2.0","method":"do_getDORBalance","params":["0x5D2Fe87b7AFd3B833cF8cf796582aBb9e7Ac3d9c"],"id":67}
+{"jsonrpc":"2.0","method":"do_getDORBalance","params":["0x5D2Fe87b7AFd3B833cF8cf796582aBb9e7Ac3d9c","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
 
 ## do_heartbeat  
  メッセージ件数取得
 ## パラメーター
 1. addr (nil時に全件）
+2. accesskey
 # パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_heartbeat","params":["0x1b1232a71ea9679e1e36a6e9d35b73e5fe135000"],"id":67}
