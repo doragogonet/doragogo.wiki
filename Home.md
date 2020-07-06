@@ -327,8 +327,10 @@ Result
 {"jsonrpc":"2.0","method":"do_writePay","params":[
         {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",  #企業担当アドレス
          "addr2": "0xdae60407e43906dE200924863623969E71B7800C", #個人アドレス
-         "stat1":"1",                                           #申請 済=1
-         "stat2":"0",                                           #支払い 済=1
+         "type":"Wei",                                           #仮想通貨種類
+         "value":"12.123",                                       #金額
+         "status":"success",                                     #状態
+         "hash":,                                                #トランザクションハッシュ
          "date":"2020/02/07"                                    #支払い日付
         },
       "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
@@ -362,20 +364,34 @@ Result
     ],"id":67}
 ```
 ## 戻り値
-1. Payment
+1. []Payment
 2. nil=異常
 
 ```json
 {
     "jsonrpc": "2.0",
     "id": 67,
-    "result": {
-        "addr1": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f",
-        "addr2": "0xdae60407e43906de200924863623969e71b7800c",
-        "stat1": "1",
-        "stat2": "0",
-        "date": "2020/02/07"
-    }
+    "result": [
+        {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",  #企業担当アドレス
+         "addr2": "0xdae60407e43906dE200924863623969E71B7800C", #個人アドレス
+         "type":"Wei",                                           #仮想通貨種類
+         "value":"12.123",                                       #金額
+         "status":"success",                                     #状態
+         "hash":,                                                #トランザクションハッシュ
+         "date":"2020/02/07"                                    #支払い日付
+        },
+
+        {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",  #企業担当アドレス
+         "addr2": "0xdae60407e43906dE200924863623969E71B7800C", #個人アドレス
+         "type":"Wei",                                           #仮想通貨種類
+         "value":"12.123",                                       #金額
+         "status":"success",                                     #状態
+         "hash":,                                                #トランザクションハッシュ
+         "date":"2020/02/07"                                    #支払い日付
+        }
+
+   
+
 }
 
 ```
