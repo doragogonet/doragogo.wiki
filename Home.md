@@ -2,6 +2,8 @@
 * ノードアクセスキーを取得：[do_getAccessKey](#do_getAccessKey)
 * ユーザ登録： [do_userRegister](#do_userRegister)
 * ログイン： [do_login](#do_login)
+* ログイン2： [do_logins](#do_logins)
+* ユーザ更新： [do_userUpdate](#userUpdate)
 * 本人認証データ保存： [do_userauthWrite](#do_userauthWrite)
 * 本認証データ取得： [do_userauthRead](#do_userauthRead)
 * ブックマーク保存： [do_writeBook](#do_writeBook)
