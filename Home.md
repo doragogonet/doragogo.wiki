@@ -192,6 +192,29 @@ Result
     }
 }
 ```
+
+## do_logins
+   複数条件でのログイン
+## パラメーター
+1. doradb.LoginKeys
+2. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_logins","params":[{
+     "tel":"090123444",
+     "openid":"aaahshshshshshsh"
+     },
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797■■"
+    ],"id":67}
+```
+## 戻り値
+1. userデータ
+2. =nil 異常
+
+
+
+
 ## do_userauthWrite
    本人認証データ保存
 ## パラメーター
