@@ -1,4 +1,5 @@
 # JSON-RPCメソッド
+* バージョンを取得：[do_getVersion](#do_getVersion)
 * ノードアクセスキーを取得：[do_getAccessKey](#do_getAccessKey)
 * ユーザ登録： [do_userRegister](#do_userRegister)
 * ログイン： [do_login](#do_login)
@@ -820,3 +821,14 @@ DOR残高取得
 
 戻り値
 RPC_User
+
+## do_getVersion
+バージョン取得
+## パラメーター
+1. AccessKey
+戻り値
+Version
+```json
+{"jsonrpc":"2.0","method":"do_getVersion
+","params":["0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
+```
