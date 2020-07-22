@@ -509,7 +509,7 @@ Result
 ## do_recvRirekiMessage
    分散メッセージ受信
 ## パラメーター
-1. RPC_MsgRireki (Toaddr必須)
+1. addr #受信先アドレス
 2. accesskey# パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_recvRirekiMessage","params":[
