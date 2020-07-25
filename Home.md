@@ -143,6 +143,26 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"do_userRegister","params":[{
 }
 
 ```
+## do_logins
+   ログイン
+## パラメーター
+1. keys {tel,openid}
+2. 認証コード:ReturnCode
+3. accesskey
+
+## パラメーター例
+```json
+{"jsonrpc":"2.0","method":"do_logins","params":[
+     {"tel":"09024394337","openid":""},
+     "0x815d7d8be5d2afd5ef399952ab8a17ecf569bc5d60f0488bc5c50ad198a8dbf2",
+    "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
+    ],"id":67}
+```
+## 戻り値
+1. userデータ
+2. =nil 異常
+
+
 ## do_login
    ログイン
 ## パラメーター
