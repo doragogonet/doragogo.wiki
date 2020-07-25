@@ -134,11 +134,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"do_userRegister","params":[{
     "key":"0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
     }],"id":67}'
 
-Result
 {
     "jsonrpc": "2.0",
     "id": 67,
-    "result": 0
+    "result": "0x815d7d8be5d2afd5ef399952ab8a17ecf569bc5d60f0488bc5c50ad198a8dbf2"
 }
 
 ```
