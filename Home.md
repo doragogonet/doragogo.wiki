@@ -146,8 +146,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"do_userRegister","params":[{
 ## do_logins
    ログイン
 ## パラメーター
-1. keys {tel,openid}
-2. 認証コード:ReturnCode
+1. keys {tel,openid,email,passwd} emailを設定した場合にpasswdが必須
+2. 認証コード:ReturnCode （email,passwdログインの時に不要）
 3. accesskey
 
 ## パラメーター例
