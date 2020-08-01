@@ -830,8 +830,7 @@ DOR残高取得
  ユーザ情報更新
 ## パラメーター
 1.RPC_User
-2.keys{tel,openid,email,passwd}
-3,AccessKey
+2,AccessKey
 # パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_userUpdate","params":[{ 
@@ -839,7 +838,6 @@ DOR残高取得
      "privkey":"ebd5ba617f1dc74fd8ed7048cb24cffbc0b161a63ef12f8bab53daa73696b4e5",
      "tel":"0902439488",
     "openid":"1"},
-    {"email":"dora@ebskk.com","passwd":"123456789"},
     "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
 
