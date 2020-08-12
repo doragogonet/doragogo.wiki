@@ -704,21 +704,19 @@ Result
 ## do_getAllRireki
    履歴書データを受信する
 ## パラメーター
-1. address
-2. accesskey
+1. accesskey
 
 
 # パラメーター例
 ```json
 {"jsonrpc":"2.0","method":"do_getAllRireki","params":[
-        "0xdae60407e43906dE200924863623969E71B7800C",
         "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
       ],"id":67}
 
 ```
 
 ## 戻り値
-1. WebResume配列
+1. string配列
 2. error
 
 ```json
@@ -727,7 +725,7 @@ Result
     "id": 67,
     "result": [
         {
-            [WebResume]
+            [json]
         }
     ]
 }
@@ -863,7 +861,7 @@ Version
 2. accesskey
 
 戻り値
-1.[]WebResume
+1.[]string
 2.error
 
 ```json
