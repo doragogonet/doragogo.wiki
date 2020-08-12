@@ -23,7 +23,7 @@
 * 履歴書原簿保存： [do_writeLedger](#do_writeLedger)
 * 履歴書原簿取得： [do_getLedger](#do_getLedger)
 * データ件数取得： [do_heartbeat](#do_heartbeat)
-
+* 履歴書検索： [do_searchRireki](#do_searchRireki)
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
