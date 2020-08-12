@@ -854,3 +854,22 @@ Version
 {"jsonrpc":"2.0","method":"do_getVersion
 ","params":["0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
+
+
+## do_searchRireki
+バージョン取得
+## パラメーター
+1. 外部検索文字列（空白で複数キーワード）
+2. accesskey
+
+戻り値
+1.[]WebResume
+2.error
+
+```json
+{"jsonrpc":"2.0","method":"do_searchRireki
+","params":["東京 プロジェクトマネージャ java",0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0],"id":67}
+```
+
+
+
