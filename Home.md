@@ -857,7 +857,24 @@ Version
 ## do_searchRireki
 バージョン取得
 ## パラメーター
-1. 外部検索文字列（空白で複数キーワード）
+1. 外部検索構造体
+```go
+type SearchKeywords struct {
+         //希望職種
+        JobClass string         `json:"job"`
+        //希望勤務国
+        Country string          `json:"country"`
+        //希望勤務地
+        Place string            `json:"place"`
+        //希望雇用形態
+        Type string             `json:"type"`
+        //希望年収
+        AnnualIncome string     `json:"income"`
+        //フリーキーワード
+        S string                `json:"s"` 
+}
+```go
+
 2. accesskey
 
 戻り値
