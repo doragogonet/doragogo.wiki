@@ -858,6 +858,7 @@ Version
 バージョン取得
 ## パラメーター
 1. 外部検索構造体
+
 ```go
 type SearchKeywords struct {
          //希望職種
