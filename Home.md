@@ -843,7 +843,7 @@ DOR残高取得
 RPC_User
 
 ## do_getVersion
-バージョン取得
+  バージョン取得
 ## パラメーター
 1. AccessKey
 戻り値
@@ -855,7 +855,7 @@ Version
 
 
 ## do_searchRireki
-バージョン取得
+履歴書検索
 ## パラメーター
 1. 外部検索構造体
 
