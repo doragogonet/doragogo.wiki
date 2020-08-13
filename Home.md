@@ -873,7 +873,7 @@ type SearchKeywords struct {
         //フリーキーワード
         S string                `json:"s"` 
 }
-```go
+```
 
 2. accesskey
 
@@ -883,7 +883,7 @@ type SearchKeywords struct {
 
 ```json
 {"jsonrpc":"2.0","method":"do_searchRireki
-","params":["東京 プロジェクトマネージャ java","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
+","params":[{"s":"東京 プロジェクトマネージャ java","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
 
 
