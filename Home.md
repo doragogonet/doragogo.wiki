@@ -716,7 +716,7 @@ Result
 ```
 
 ## 戻り値
-1. string配列
+1. アドレス[]配列
 2. error
 
 ```json
@@ -725,7 +725,9 @@ Result
     "id": 67,
     "result": [
         {
-            [json]
+        "0x3420363b3c7870caa47ed67bb230b3ff1c4a6f16",
+        "0x44323faff597168549aff251290dc9fd75c7cd77",
+        "0x56ffdac1c629608b870d8de91819f3b8e44ce794"
         }
     ]
 }
@@ -857,7 +859,7 @@ Version
 ## do_searchRireki
 履歴書検索
 ## パラメーター
-1. 外部検索構造体
+1. アドレス配列
 
 ```go
 type SearchKeywords struct {
@@ -879,7 +881,7 @@ type SearchKeywords struct {
 2. accesskey
 
 戻り値
-1.[]string
+1.[]address
 2.error
 
 ```json
