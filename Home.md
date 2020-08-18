@@ -860,7 +860,7 @@ Version
 ## do_searchRireki
 履歴書検索
 ## パラメーター
-1. アドレス配列
+1. 検索条件
 
 ```go
 type SearchKeywords struct {
@@ -890,5 +890,18 @@ type SearchKeywords struct {
 ","params":[{"s":"東京 プロジェクトマネージャ java","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
 
+##do_getRirekisByNumber
+ブロックチェーン上の履歴書検索
+## パラメーター
+1.最新ブロック数
+2.accesskey
 
+```json
+{"jsonrpc":"2.0","method":"do_getRirekisByNumber
+","params":[20,"0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
+```
+
+戻り値
+1.[]address
+2.error
 
