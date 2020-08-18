@@ -24,6 +24,7 @@
 * 履歴書原簿取得： [do_getLedger](#do_getLedger)
 * データ件数取得： [do_heartbeat](#do_heartbeat)
 * 履歴書検索： [do_searchRireki](#do_searchRireki)
+* ブロックチェーンにある履歴書検索： [do_getRirekisByNumber](#do_getRirekisByNumber)
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
