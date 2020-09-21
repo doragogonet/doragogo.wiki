@@ -288,6 +288,18 @@ Result
    ブックマーク保存
 ## パラメーター
 1. Bookmarkデータ
+
+```go
+        Address1      common.Address    `json:"addr1"`    //自分アドレス
+        Address2      common.Address    `json:"addr2"`    //相手アドレス
+        Name            string          `json:"name"`     //相手名称
+        Rename          string          `json:"rename"`   //相手別名
+        Update          string          `json:"date"`     //更新日付時刻
+        Status1         string          `json:"status1"`  //状態1
+        Status2         string          `json:"status2"`  //状態2
+        Status3         string          `json:"status3"`  //状態3
+```
+
 2. accesskey
 
 ## パラメーター例
@@ -295,9 +307,9 @@ Result
 {"jsonrpc":"2.0","method":"do_writeBook","params":[
        {"addr1":"0xE7d7f1ECf76e2dC3d5fa9cEd63a8ECb8693dDb1f",
         "addr2":"0xdae60407e43906dE200924863623969E71B7800C",
-        "bn":"",
+        "name":"",
         "date":"2020/02/07 22:01",
-        "memo":"メモ"
+        "status1":"メモ"
 },
     "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
     ],"id":67}
@@ -339,9 +351,9 @@ Result
     "result": {
         "addr1": "0xe7d7f1ecf76e2dc3d5fa9ced63a8ecb8693ddb1f",
         "addr2": "0xdae60407e43906de200924863623969e71b7800c",
-        "bn": "",
+        "name": "",
         "date": "2020/02/07 22:01",
-        "memo": "メモ"
+        "status1": "メモ"
     }
 }
 ```
