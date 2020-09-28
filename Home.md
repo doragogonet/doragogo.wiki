@@ -329,7 +329,7 @@ Result
    ブックマーク取得
 ## パラメーター
 1. addr1
-2. addr2
+2. addr2 （空白の場合、addr1関連の全件)
 3. accesskey
 
 ## パラメーター例
@@ -341,7 +341,7 @@ Result
     ],"id":67}
 ```
 ## 戻り値
-1. Bookmark
+1. []Bookmark
 2. nil=異常
 
 ```json
