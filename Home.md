@@ -290,15 +290,17 @@ Result
 1. Bookmarkデータ
 
 ```go
-        Address1      common.Address    `json:"addr1"`    //自分アドレス
-        Address2      common.Address    `json:"addr2"`    //相手アドレス
-        Name            string          `json:"name"`     //相手名称
+        Address1        string          `json:"addr1"`    //自分アドレス
+        Address2        string          `json:"addr2"`    //相手アドレス
+        Logo            string          `json:"logo"`     //会社 LOGO
+        Avatar          string          `json:"avatar"`   //アバター
+        CompanyName     string          `json:"name"`     //会社名称
         Rename          string          `json:"rename"`   //相手別名
         Update          string          `json:"date"`     //更新日付時刻
         Status1         string          `json:"status1"`  //状態1
         Status2         string          `json:"status2"`  //状態2
         Status3         string          `json:"status3"`  //状態3
-```
+}```
 
 2. accesskey
 
@@ -511,6 +513,16 @@ Result
    分散メッセージ送信
 ## パラメーター
 1. RPC_MsgRireki
+```go
+type RPC_MsgRireki struct {
+
+         FromAddr  common.Address       `json:"from"`  //送信アドレス
+         ToAddr    common.Address       `json:"to"`    //受信アドレス(key1)
+         Data      string               `json:"data"`  //データ
+         Kubun     string               `json:"kubun"` //申請S 許可A そのたC
+ }
+```
+
 2. port
 3. accesskey
 
