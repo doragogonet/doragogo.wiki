@@ -25,6 +25,8 @@
 * データ件数取得： [do_heartbeat](#do_heartbeat)
 * 履歴書検索： [do_searchRireki](#do_searchRireki)
 * ブロックチェーンにある履歴書検索： [do_getRirekisByNumber](#do_getRirekisByNumber)
+* B2Bメッセージ取得： [do_readB2B](#do_readB2B)
+
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
@@ -926,6 +928,17 @@ type SearchKeywords struct {
 ```
 
 戻り値
-1.[]address
+1.[]RPC_MsgRireki
 2.error
 
+
+
+## do_readB2B
+B2Bメッセージ取得
+## パラメーター
+1.区分 99システムメッセージ,20企業人材募集,21企業案件配信 
+2.accesskey
+```json
+{"jsonrpc":"2.0","method":"do_readB2B
+","params":["99","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
+```
