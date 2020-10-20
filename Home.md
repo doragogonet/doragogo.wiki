@@ -525,8 +525,7 @@ type RPC_MsgRireki struct {
  }
 ```
 
-2. port
-3. accesskey
+2. accesskey
 
 # パラメーター例
 ```json
@@ -537,7 +536,6 @@ type RPC_MsgRireki struct {
          "data":"よろしくお願い申し上げます。",
          "time":"2020/02/08 11:03"
        },
-       "8546",
         "0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"
     ],"id":67}
 ```
