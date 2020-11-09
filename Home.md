@@ -521,7 +521,8 @@ type RPC_MsgRireki struct {
          FromAddr  common.Address       `json:"from"`  //送信アドレス
          ToAddr    common.Address       `json:"to"`    //受信アドレス(key1)
          Data      string               `json:"data"`  //データ
-         Kubun     string               `json:"kubun"` //申請S 許可A そのたC
+         Kubun     string               `json:"kubun"` //申請S 許可A そのたC  違反報告ER
+
  }
 ```
 
