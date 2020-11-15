@@ -26,6 +26,7 @@
 * 履歴書検索： [do_searchRireki](#do_searchRireki)
 * ブロックチェーンにある履歴書検索： [do_getRirekisByNumber](#do_getRirekisByNumber)
 * B2Bメッセージ取得： [do_readB2B](#do_readB2B)
+* Key取得： [do_getDoragogoKey](#do_getDoragogoKey)
 
 
 # JSON RPC APIリファレンス
@@ -941,3 +942,20 @@ B2Bメッセージ取得
 {"jsonrpc":"2.0","method":"do_readB2B
 ","params":["99","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
+
+
+##do_getDoragogoKey
+アドレス、秘密、公開鍵を取得
+```json
+{"jsonrpc":"2.0","method":"do_getDoragogoKey","params":[],"id":67}
+```
+戻り値
+```go
+type Key struct {
+        Address common.Address
+        PrivateKey string
+        PublicKey string
+}
+```
+
+
