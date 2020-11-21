@@ -28,7 +28,10 @@ type EdiFile struct {
 
 
 ## EDIトランザクションハッシュを取得
-func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 common.Address, accesskey string) ([]string,error){
+```go
+func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 common.Address, accesskey string) ([]string,error)
+```
+
 ## do_getEdiblock
    EDI（ファイル）データをブロックチェーンに送信   
 ## パラメーター
@@ -40,8 +43,9 @@ func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 com
 2. error
 
 ## EDIデータを取得
-func (s *DoraAPI)GetEDI(ctx context.Context,hash string,accessKey string ) (*edi.EdiFile,error) {
-
+```go
+func (s *DoraAPI)GetEDI(ctx context.Context,hash string,accessKey string ) (*edi.EdiFile,error)
+```
 ## do_getEDI
 
 ## パラメーター
