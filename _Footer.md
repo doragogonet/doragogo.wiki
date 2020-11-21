@@ -26,3 +26,17 @@ type EdiFile struct {
 
 2. error
 
+
+## ブロックチェーンEDIを取得
+func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 common.Address, accesskey string) ([]string,error){
+## do_getEdiblock
+   EDI（ファイル）データをブロックチェーンに送信   
+## パラメーター
+1. 送信側アドレス
+2. 受信側アドレス
+3. accessKey
+## 戻り値
+1.トランザクションハッシュの配列
+2.error
+
+
