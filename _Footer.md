@@ -1,4 +1,7 @@
 # ファイル転送機能
+```go
+func (s *DoraAPI) SendEDI(ctx context.Context, f edi.EdiFile, accessKey string) (*types.Receipt,error)
+```
 
 ## do_sendEDI
    EDI（ファイル）データをブロックチェーンに送信   
@@ -18,9 +21,6 @@ type EdiFile struct {
 ```
 2.accessKey
 
-```go
-func (s *DoraAPI) SendEDI(ctx context.Context, f edi.EdiFile, accessKey string) (*types.Receipt,error)
-```
 ## 戻り値
 1. types.Receipt
 
