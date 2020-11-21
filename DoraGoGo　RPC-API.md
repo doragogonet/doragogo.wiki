@@ -27,7 +27,7 @@
 * ブロックチェーンにある履歴書検索： [do_getRirekisByNumber](#do_getRirekisByNumber)
 * B2Bメッセージ取得： [do_readB2B](#do_readB2B)
 * Key取得： [do_getDoragogoKey](#do_getDoragogoKey)
-* ファイル転送機能： [ファイル転送機能](#ファイル転送機能（EDI）)
+* ファイル転送機能： [ファイル転送機能](#https://github.com/doragogonet/doragogo/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E8%BB%A2%E9%80%81%E6%A9%9F%E8%83%BD%EF%BC%88EDI%EF%BC%89)
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
