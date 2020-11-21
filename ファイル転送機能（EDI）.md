@@ -1,10 +1,10 @@
 # ファイル転送機能
+
+## EDI（ファイル）データをブロックチェーンに送信
+ do_sendEDI
 ```go
 func (s *DoraAPI) SendEDI(ctx context.Context, f edi.EdiFile, accessKey string) (*types.Receipt,error)
-```
-
-## do_sendEDI
-   EDI（ファイル）データをブロックチェーンに送信   
+``` 
 ## パラメーター
 1. EdiFile
 ```go
@@ -28,12 +28,11 @@ type EdiFile struct {
 
 
 ## EDIトランザクションハッシュを取得
+## do_getEdiblock
 ```go
 func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 common.Address, accesskey string) ([]string,error)
 ```
 
-## do_getEdiblock
-   EDI（ファイル）データをブロックチェーンに送信   
 ## パラメーター
 1. 送信側アドレス
 2. 受信側アドレス
@@ -43,10 +42,11 @@ func (s *DoraAPI)GetEdiblock(ctx context.Context,addr1 common.Address, addr2 com
 2. error
 
 ## EDIデータを取得
+## do_getEDI
+
 ```go
 func (s *DoraAPI)GetEDI(ctx context.Context,hash string,accessKey string ) (*edi.EdiFile,error)
 ```
-## do_getEDI
 
 ## パラメーター
 1. トランザクションハッシュ
