@@ -944,7 +944,7 @@ B2Bメッセージ取得
 ```
 
 
-##do_getDoragogoKey
+## do_getDoragogoKey
 アドレス、秘密、公開鍵を取得
 ```json
 {"jsonrpc":"2.0","method":"do_getDoragogoKey","params":[],"id":67}
