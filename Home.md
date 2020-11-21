@@ -28,7 +28,7 @@
 * B2Bメッセージ取得： [do_readB2B](#do_readB2B)
 * Key取得： [do_getDoragogoKey](#do_getDoragogoKey)
 * ファイル転送機能： [EDI](#EDI)
-
+* ファイル転送機能： [ファイル転送機能](#ファイル転送機能)
 
 # JSON RPC APIリファレンス
 ## do_getAccessKey
