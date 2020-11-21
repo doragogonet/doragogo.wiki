@@ -1,7 +1,5 @@
-# ファイル転送機能
-
 ## EDI（ファイル）データをブロックチェーンに送信
- do_sendEDI
+## do_sendEDI
 ```go
 func (s *DoraAPI) SendEDI(ctx context.Context, f edi.EdiFile, accessKey string) (*types.Receipt,error)
 ``` 
