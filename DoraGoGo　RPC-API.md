@@ -632,7 +632,10 @@ type RPC_MsgRireki struct {
             },
          ],
         "resume2": {//希望条件
-            "job":			//希望職種,
+        
+            "job1"://職種大分類
+            "job2"://職種中分類
+            "job3"://職種小分類
             "country": 		//希望勤務国,
             "place": 		//希望勤務地,
             "type": 		//希望雇用形態,
