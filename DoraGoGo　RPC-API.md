@@ -906,8 +906,9 @@ type SearchKeywords struct {
         S string                `json:"s"` 
 }
 ```
+2. number
 
-2. accesskey
+3. accesskey
 
 戻り値
 1.[]address
@@ -915,7 +916,7 @@ type SearchKeywords struct {
 
 ```json
 {"jsonrpc":"2.0","method":"do_searchRireki
-","params":[{"s":"東京 プロジェクトマネージャ java","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
+","params":[{"s":"東京 プロジェクトマネージャ java","100","0xd31a7421ad05f5589d438ca9bdc4d34ff1c1748c075fb1b1007bf425ea1797a0"],"id":67}
 ```
 
 ## do_getRirekisByNumber
